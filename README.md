@@ -1,6 +1,9 @@
-# X42 LoRa node receiver for the Heltec WiFi LoRa 32 V3
+# X42 Integrator Node LoRa receiver for the Heltec WiFi LoRa 32 V3
 
-Receives the packets of the X42-Nodes operating in LBT mode (listen-before-talk), shows them on the display and sends them to an MQTT broker, for example for Home Assistant.
+Battery-powered LoRa water tank level sensor for integration into proprietary systems, Home Assistant projects, Node-RED and MQTT, by X42 Monitoring (Australia).
+Details about the node can be found at x42monitoring.com
+This project is about the decoder `NodePacket.h`. A working example is given targeting MQTT and Home Assistant applications.
+The example receives the packets of the X42-Nodes operating in LBT mode (listen-before-talk), shows them on the display and serial output, filters against node UIDs, then sends them to an MQTT broker, for example for Home Assistant.
 
 ## Setup
 
